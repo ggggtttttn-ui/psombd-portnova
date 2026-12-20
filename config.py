@@ -8,7 +8,7 @@ HIGHCUT = 35.0
 
 # Параметры обнаружения экстрасистол
 PREMATURE_THRESHOLD = 0.75
-RR_WINDOW = 8
+RR_WINDOW = 5
 
 # Параметры поиска R-пиков
 MIN_PEAK_DISTANCE = 0.25
